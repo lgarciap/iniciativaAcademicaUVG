@@ -17,11 +17,11 @@
 \subsection*{2.2 Específicas}
 % Defina las competencias específicas del curso. Para cada competencia, liste los saberes conceptuales, procedimentales y actitudinales que se desarrollarán en el curso.
 % Si su curso tiene más de 3 competencias específicas, copie y pegue el bloque de código de la competencia las veces que sea necesario.
-\competencia{Aplica conocimientos básicos de estadísticas para, luego de comprender el problema planteado, seleccione la mejor técnica a utilizar para resolverlo.}{
-    \item Comprensión de las variables de estudio.
-    \item Estadística descriptiva
-    \item Análisis exploratorio.
-    \item Reconocimiento de la variable respuesta.
+\competencia{Selecciona una técnica estadística descriptiva básica para abordar el problema planteado, considerando el objetivo del análisis, el tipo de datos disponibles y las condiciones de aplicación de la técnica.}{
+    \item Examina la calidad de los datos de las variables relevantes para el objetivo del análisis, con atención a valores faltantes, registros duplicados e inconsistencias.
+    \item Analiza las distribuciones y relaciones entre variables mediante medidas descriptivas y gráficos acordes con el tipo de datos, con atención a patrones y posibles valores atípicos.
+    \item Justifica la elección de una técnica estadística para el problema planteado mediante una síntesis de los hallazgos del análisis exploratorio.
+    
 }{
     \item Realiza un análisis de las variables del conjunto de datos.
     \item Reconoce la variable respuesta y las variables que aportan más al modelo que se desea obtener.
@@ -33,22 +33,11 @@
 }
 
 
-\competencia{Analiza el problema a resolver para aplicar la técnica de aprendizaje automático más adecuada para su resolución.}{
-    \item Aplicaciones del aprendizaje automático para la resolución de problemas.
-    \item Tipos de aprendizaje automático (supervisado, no supervisado, semi-supervisado y por refuerzo )
-    \item Construcción de modelos de aprendizaje automático.
-    \item Indicadores de rendimiento de modelos de aprendizaje automático: exploratorios y predictivos.
-    \begin{itemize}
-        \item Métricas de evaluación para modelos de clasificación.
-        \item Métricas de evaluación para modelos de regresión.
-        \item Relación sesgo-varianza.
-    \end{itemize}
-    \item Técnicas para evitar sobreajuste: 
-    \begin{itemize}
-        \item Validación Cruzada
-        \item Remuestreo (Bootstrap)
-    \end{itemize}
-   
+\competencia{Aplica técnicas de aprendizaje no supervisado para la identificación de patrones o estructuras, según el objetivo del análisis y las características de los datos.}{
+    \item Aplica técnicas de agrupamiento (clustering) con base en el análisis del conjunto de datos, la evaluación de la calidad de los mismos y la interpretación de los grupos obtenidos.
+    \item Utiliza el algoritmo Apriori para la obtención de reglas de asociación, con base en criterios de soporte, confianza y elevación.
+    \item Emplea el análisis de componentes principales (PCA) para la reducción de la dimensionalidad, según la proporción de varianza explicada por los componentes.
+
 }{
     \item Determina la técnica de aprendizaje automático a utilizar dada la situación planteada.
     \item Selecciona los modelos y algoritmos adecuados para resolver el problema.
@@ -60,34 +49,12 @@
     \item Tiene disposición para comunicarse efectivamente y asumir responsabilidades en un equipo de trabajo.
 }
 
-\competencia{Implementa algoritmos de aprendizaje automático utilizando modelos predictivos y clasificatorios según sea el caso.}{
-    \item Algoritmos de aprendizaje no supervisados: 
-    \item \begin{itemize}
-        \item Clustering: K-means, clustering jerárquico, Mixture of Gaussians.
-        \item Reglas de asociación: Apriori
-        \item Reducción de dimensionalidad: PCA
-        \item Otros algoritmos no supervisados: SVD, t-SNE, UMAP, ICA 
-    \end{itemize} 
-    \item Algoritmos de aprendizaje supervisados:
-    \begin{itemize}
-        \item Regresión lineal
-        \item Regresión logística.
-        \item Árboles de decisión y Random Forest.
-        \item Máquinas de vectores de soporte (SVM).
-        \item Redes neuronales artificiales.
-        \item Bayes ingenuo.
-        \item K-vecinos más cercanos (KNN).
-    \end{itemize}
-    \item Algoritmos de aprendizaje semisupervisados:   
-    \begin{itemize}
-        \item Self-training
-        \item Co-training
-        \item Propagación
-        \item SVM semi supervisado
-        \item Generativos
-        \item k-means con restricciones
-        \item Laplacian SVM.
-    \end{itemize} 
+\competencia{Evalúa el desempeño de modelos de aprendizaje supervisado bajo un mismo esquema de validación y con métricas acordes con el objetivo del análisis, para la selección del algoritmo más adecuado al problema de regresión o clasificación}{
+    \item Prepara los datos para problemas de regresión o clasificación mediante la partición en conjuntos de entrenamiento y prueba y la ingeniería de características.
+    \item Implementa modelos de regresión y clasificación con algoritmos de aprendizaje supervisado acordes con el tipo de variable respuesta.
+    \item Ajusta los hiperparámetros de los modelos con base en los resultados de la validación cruzada y el diagnóstico de sobreajuste o subajuste.
+    \item Justifica la elección del algoritmo mediante la comparación del desempeño de los modelos candidatos bajo un mismo esquema de validación y con métricas acordes con el objetivo del análisis.
+     
 }{
     \item Aplica algoritmos de minería de datos en data sets de la vida real.
     \item Utiliza las principales características de cada algoritmo para identificar qué tipo de algoritmo debe de utilizarse en cada situación.
@@ -110,8 +77,8 @@
         \hline
          \multicolumn{1}{|c|}{\textbf{Competencia Específica de la Carrera}} & 
          \multicolumn{1}{c|}{\textbf{Subcompetencias desarrolladas en el curso}} \\ \hline 
-         CE12. Desarrollar algoritmos inteligentes con la representación y mecanismo de razonamientos adecuados en contextos específicos.& Implementa algoritmos de aprendizaje automático utilizando modelos predictivos y clasificatorios según sea el caso. \\ \hline 
-         CE13. Evaluar los algoritmos inteligentes más adecuados para problemas específicos.& Analiza el problema a resolver para aplicar la técnica de aprendizaje automático más adecuada para su resolución. \\ \hline 
-         CE16. Analizar datos empleando algoritmos y herramientas de aprendizaje de máquina y minería de datos.& Aplica conocimientos básicos de estadísticas para, luego de comprender el problema planteado, seleccione la mejor técnica a utilizar para resolverlo. \\ \hline 
+         CE12. Desarrollar algoritmos inteligentes con la representación y mecanismo de razonamientos adecuados en contextos específicos.& Aplica técnicas de aprendizaje no supervisado para la identificación de patrones o estructuras, según el objetivo del análisis y las características de los datos.\\ \hline 
+         CE13. Evaluar los algoritmos inteligentes más adecuados para problemas específicos.& Evalúa el desempeño de modelos de aprendizaje supervisado bajo un mismo esquema de validación y con métricas acordes con el objetivo del análisis, para la selección del algoritmo más adecuado al problema de regresión o clasificación. \\ \hline 
+         CE16. Analizar datos empleando algoritmos y herramientas de aprendizaje de máquina y minería de datos.& Selecciona una técnica estadística descriptiva básica para abordar el problema planteado, considerando el objetivo del análisis, el tipo de datos disponibles y las condiciones de aplicación de la técnica. \\ \hline 
     \end{tabularx}
 \end{table}
